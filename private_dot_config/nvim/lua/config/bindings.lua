@@ -33,6 +33,7 @@ vim.keymap.set("n", "<leader>r", "<cmd>Rg<Cr>")
 vim.keymap.set("n", "<leader>t", "<cmd>TagbarToggle<CR>")
 vim.keymap.set("n", "<leader>w", "<cmd>set invwrap<CR>")
 vim.keymap.set("n", "<leader>R", "<cmd>LSPRestart<CR>")
+vim.keymap.set("n", "+", "<cmd>Oil<CR>", { noremap = true, silent = true, desc = "Open Oil in current buffer" })
 vim.keymap.set("n", "-", "<cmd>split | Oil<CR>", { noremap = true, silent = true, desc = "Open Oil in split" })
 vim.keymap.set("n", "<leader>|", "<cmd>vsplit | Oil<CR>", { noremap = true, silent = true, desc = "Open Oil in vsplit" })
 -- I hate accidental clicks from the touchpad, but I like scrolling
@@ -54,3 +55,5 @@ vim.api.nvim_set_keymap("c", "<C-E>", "<End>", opts)
 vim.api.nvim_set_keymap("c", "<C-D>", "<Del>", opts)
 vim.api.nvim_set_keymap("c", "<M-f>", "<S-Right>", opts)
 vim.api.nvim_set_keymap("c", "<M-b>", "<S-Left>", opts)
+
+vim.api.nvim_set_keymap("n", "<leader>s", "<Cmd>lua MiniTrailspace.trim()<CR>", opts)

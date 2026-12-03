@@ -5,6 +5,7 @@ require("lazy").setup({
   { 'folke/neodev.nvim', { 'folke/neoconf.nvim', cmd = 'Neoconf' } },
   { 'junegunn/vim-easy-align' },
   require("plugins.testing.trouble"),
+  { 'nvim-mini/mini.trailspace', version = false, opts = {} },
   require("plugins.approved.render-markdown"),
   { "ellisonleao/gruvbox.nvim", priority = 1000 , config = true, opts = {} },
 
@@ -78,7 +79,7 @@ require("lualine").setup({
 })
 
 require("config.lsp")
-require("helpers")
+-- require("helpers")
 require("config.settings")
 require("config.bindings")
 

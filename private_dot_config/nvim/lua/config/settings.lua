@@ -49,7 +49,7 @@ vim.cmd 'iabbrev ml! Michael Lamertz'
 vim.cmd 'runtime macros/matchit.vim'
 
 vim.opt.list = true
-vim.opt.listchars = {tab = '» ', trail = '·', nbsp = '␣'}
+-- vim.opt.listchars = {tab = '» ', trail = '·', nbsp = '␣'}
 -- vim.o.listchars = {eol = '↵', trail = '~', tab = '>-', nbsp = '␣'}
 -- vim.o.listchars = {tab = '▷', trail = '·', extends = '◣', precedes = '◢', nbsp = '○'}
 vim.cmd('match errorMsg /\\s\\+$/')
