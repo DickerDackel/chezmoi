@@ -7,6 +7,8 @@ require("lazy").setup({
   require("plugins.testing.trouble"),
   { 'nvim-mini/mini.align', version = false, opts = {} },
   { 'nvim-mini/mini.trailspace', version = false, opts = {} },
+  require("plugins.testing.textobjects"),
+
   require("plugins.approved.render-markdown"),
   { "ellisonleao/gruvbox.nvim", priority = 1000 , config = true, opts = {} },
 
