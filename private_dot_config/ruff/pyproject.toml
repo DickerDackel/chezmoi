@@ -18,8 +18,10 @@ ignore = [
     # "ANN",  # flake8/ruff annotations (ANN) disabled globally right now.  Goes back to extend probably
     "ANN401",  # ANN401 Dynamically typed expressions (typing.Any) are disallowed in `*args`
     "E201",  # E201 whitespace after '('
+    "E221",  # E221 multiple spaces before operator
     "E241",  # E241 multiple spaces after ','
     "E265",  # E265 block comment should start with '# '
+    "E272",  # E272 multiple spaces before keyword [E272]
     "E303",  # E303 too-many-blank-lines --> Buggy, reports top-level whitespace
     "E501",  # E501 line-too-long - Line too long ({width} > {limit})
     "E701",  # E701 Multiple statements on one line (colon)

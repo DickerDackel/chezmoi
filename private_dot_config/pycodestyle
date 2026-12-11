@@ -9,6 +9,6 @@ count = False
 # E741 ambiguous variable name [E741]
 # W503 line break before binary operator
 # E501 Line too long ({width} > {limit})
-ignore = E129, E201, E241, E265, E501, E701, E704, E741, W503
+ignore = E129, E201, E221, E241, E265, E501, E701, E704, E741, W503
 max-line-length = 128
 statistics = True
