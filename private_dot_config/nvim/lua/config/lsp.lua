@@ -112,7 +112,13 @@ vim.lsp.config('pylsp', {
 })
 -- vim.lsp.config('pyrefly', { } )
 -- vim.lsp.config('pyright', { } )
-vim.lsp.config('ruff', { } )
+vim.lsp.config('ruff', {
+  init_options = {
+    settings = {
+      logLevel = 'info'
+    }
+  }
+} )
 -- vim.lsp.config('ty', { } )
 vim.lsp.config('stylua', { } )
 vim.lsp.config('lua_ls', {
