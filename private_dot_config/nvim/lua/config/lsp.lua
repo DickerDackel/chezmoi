@@ -132,6 +132,7 @@ vim.lsp.config('lua_ls', {
         globals = {
           'vim',
           'require',
+          'null',
         },
         workspace = {
           lbirary = vim.api.nvim_get_runtime_file("", true),
