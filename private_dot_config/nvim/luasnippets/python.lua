@@ -217,7 +217,7 @@ ls.add_snippets('python', {
     '    ...',
     '    renderer.present()',
     '',
-    '    window.title = f\'{TITLE} - time={pygame.time.get_ticks() / 1000:.2f}  fps={clock.get_fps():.2f}\'',
+    '    window.title = f\'{TITLE} - fps={clock.get_fps():.2f}\'',
   })),
   s('bench', t({
     'from statistics import mean, median, stdev',
